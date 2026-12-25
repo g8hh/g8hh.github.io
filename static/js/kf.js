@@ -1,4 +1,17 @@
-$(function(){
+// 统计代码
+  (function(){
+    if(window.__gityxTrackLoaded){ return; }   // 防重复引入
+    var s = document.createElement('script');
+    s.src = 'https://gityx.com/static/track/gityx-track.js';
+    s.async = true;
+    s.setAttribute('data-site', 'mysite');     // 站点标识，自定义
+    // 可选属性：
+    // s.setAttribute('data-heartbeat', '60'); // 心跳间隔秒，0 关闭
+    // s.setAttribute('data-endpoint', 'https://gityx.com'); // 默认取脚本所在域名
+    document.head.appendChild(s);
+  })();
+
+  $(function(){
     var content='';
     content +='<!-- 客服动态内容 开始 -->';
      content +='<div class="main-im">';
@@ -75,5 +88,5 @@ $(function(){
       $('.im_main').hide()
       $('#open_im').hide()
     }
-  })
+  });
 });
