@@ -4,7 +4,7 @@
     var s = document.createElement('script');
     s.src = 'https://gityx.com/static/track/gityx-track.js';
     s.async = true;
-    s.setAttribute('data-site', 'mysite');     // 站点标识，自定义
+    s.setAttribute('data-site', 'github.io');     // 站点标识，自定义
     // 可选属性：
     // s.setAttribute('data-heartbeat', '60'); // 心跳间隔秒，0 关闭
     // s.setAttribute('data-endpoint', 'https://gityx.com'); // 默认取脚本所在域名
